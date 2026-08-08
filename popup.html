@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Azkar Reminder</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1>Azkar Reminder</h1>
+      <label class="switch">
+        <input type="checkbox" id="enabledToggle" checked />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="preview" id="preview">
+      <div class="arabic" id="previewArabic">سُبْحَانَ اللَّهِ</div>
+      <div class="meaning" id="previewMeaning">SubhanAllah — Glory be to Allah</div>
+    </div>
+
+    <div class="field">
+      <label for="styleSelect">Popup style</label>
+      <select id="styleSelect">
+        <option value="custom">Custom in-page card</option>
+        <option value="native">Native OS notification</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="intervalSelect">Remind me every</label>
+      <select id="intervalSelect">
+        <option value="5">5 minutes</option>
+        <option value="10">10 minutes</option>
+        <option value="15">15 minutes</option>
+        <option value="20">20 minutes</option>
+        <option value="30">30 minutes</option>
+        <option value="45">45 minutes</option>
+        <option value="60">1 hour</option>
+        <option value="90">1.5 hours</option>
+        <option value="120">2 hours</option>
+        <option value="180">3 hours</option>
+        <option value="240">4 hours</option>
+        <option value="360">6 hours</option>
+        <option value="custom">Custom…</option>
+      </select>
+      <input
+        type="number"
+        id="customIntervalInput"
+        class="custom-interval"
+        min="1"
+        max="1440"
+        placeholder="Minutes (1–1440)"
+        style="display:none"
+      />
+    </div>
+
+    <button id="showNowBtn" class="show-now-btn">Show one now</button>
+    <button id="editListBtn" class="edit-list-btn">Edit azkar list</button>
+
+    <p class="hint">Notifications appear even if this popup is closed.</p>
+  </div>
+  <script src="azkar-data.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Azkar Reminder — Edit List</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Edit Azkar List</h1>
+      <p class="sub">These are the phrases that show up in your reminders. Edit, delete, or add your own.</p>
+    </header>
+
+    <div id="rows" class="rows"></div>
+
+    <button id="addRowBtn" class="add-btn">+ Add azkar</button>
+
+    <div class="actions">
+      <button id="saveBtn" class="save-btn">Save changes</button>
+      <button id="resetBtn" class="reset-btn">Reset to default list</button>
+    </div>
+
+    <p id="statusMsg" class="status"></p>
+  </div>
+
+  <script src="azkar-data.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
